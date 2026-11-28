@@ -6,7 +6,7 @@
 
 Implemented using `constexpr` everywhere.
 
-The advanced techniques employed here are heavily based upon the work by Jules Pénochot in
+The advanced techniques employed here are heavily based upon the work by Jules Pénuchot in
 [Advanced techniques for high performance code generation](https://theses.hal.science/tel-04751989v1/document)
 and its reference repository [poacher](https://github.com/JPenuchot/poacher/).
 
